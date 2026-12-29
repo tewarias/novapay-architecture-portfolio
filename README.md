@@ -35,7 +35,7 @@ One payout of each pair is a duplicate. Over these 13 evenings, that adds up to 
 
 [![NovaPay's payouts page: on 26 and 27 December the merchant received two equal payouts each evening, started by two different cron files on the same server](images/paid-twice.png)](images/paid-twice.png)
 
-*Two of the 13 evenings, on NovaPay's own payouts page. The payout IDs are covered.*
+*Two of the 13 evenings, on NovaPay's own payouts page. The yellow marks show that the two payouts of each evening came from two different cron files.*
 
 **The second cron job is only half of the cause.** Removing it stops today's problem, but any repeated request could still pay a merchant twice. The application itself should be **idempotent**: however often the same payout is requested, it is paid once.
 
@@ -93,7 +93,7 @@ So "read-only" was an instruction, not a control. I would fix it in this order:
 2. **Improve the guard.** It asks a person before any script runs.
 3. **Repeat the dry run.** AWS should then refuse it.
 
-**More detail, with pictures from the sessions:** [Testing the guard](docs/BEHIND-THE-SCENES.md#6-testing-the-guard-with-six-commands) | [The dry run](docs/BEHIND-THE-SCENES.md#7-testing-the-aws-identity-behind-the-guard) | [The activity log](docs/BEHIND-THE-SCENES.md#5-checking-what-the-agents-really-did)
+**More detail, with pictures from the sessions:** [Testing the guard](docs/BEHIND-THE-SCENES.md#7-testing-the-guard-with-six-commands) | [The dry run](docs/BEHIND-THE-SCENES.md#8-testing-the-aws-identity-behind-the-guard) | [The activity log](docs/BEHIND-THE-SCENES.md#6-checking-what-the-agents-really-did)
 
 ## What I would recommend next
 
