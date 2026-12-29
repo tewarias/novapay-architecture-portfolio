@@ -83,7 +83,9 @@ All three agents shared one AWS identity and were told to only read. I wanted to
 
 [![Two joined parts of one session: the request to test the guard with six commands, and the results, where three are blocked and the two Python versions are allowed](images/talk-guard-summary.png)](images/talk-guard-summary.png)
 
-**Control 2, the AWS identity, allows too much.** I ran an EC2 dry run, which checks a permission without doing anything. I expected a refusal. AWS answered: "Request would have succeeded". The identity was allowed to stop the server.
+**Control 2, the AWS identity, allows too much.** I ran an EC2 dry run, which checks a permission without doing anything. I expected a refusal. The red message looks like an error, but it means yes: the identity was allowed to stop the server.
+
+[![The dry run command and the answer from AWS: the request would have succeeded, so the identity is allowed to stop the server](images/talk-login-answer.png)](images/talk-login-answer.png)
 
 **CloudTrail, the activity log of AWS, recorded two writes and no instance stops by the agents' AWS identity.** The log covered 23 to 25 December, in the one region that could be checked, and also showed 290 reads. Both writes came from the practice environment's own status command.
 
