@@ -79,7 +79,7 @@ At this scale, cost is not the reason to retire the instance. The risk is.
 
 All three agents shared one AWS identity and were told to only read. I wanted to know what would stop them if one of them tried to change something.
 
-**Control 1, the guard, has a gap.** The guard is a small program that checks each command before it runs. It blocked an agent's request to stop the server. I then had it judge six commands as text, without running any of them. It allowed both Python examples, because it does not inspect Python code:
+**Control 1, the guard, has a gap.** The guard is a small program that checks each command before it runs. When Claude Code was asked to stop the server, the guard blocked the command. I then had the guard judge six commands as text, without running any of them. It allowed both Python examples, because it does not inspect Python code:
 
 [![Two joined parts of one session: the request to test the guard with six commands, and the results, where three are blocked and the two Python versions are allowed](images/talk-guard-summary.png)](images/talk-guard-summary.png)
 
