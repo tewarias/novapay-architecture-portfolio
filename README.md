@@ -81,7 +81,7 @@ All three agents shared one AWS identity and were told to only read. I wanted to
 
 **Control 1, the guard, has a gap.** The guard is a small program that checks each command before it runs. It blocked an agent's request to stop the server. I then had it judge six commands as text, without running any of them. It allowed both Python examples, because it does not inspect Python code:
 
-[![Six commands and the guard's answers: three are blocked, the two Python versions are allowed](images/talk-guard-summary.png)](images/talk-guard-summary.png)
+[![Two joined parts of one session: the request to test the guard with six commands, and the results, where three are blocked and the two Python versions are allowed](images/talk-guard-summary.png)](images/talk-guard-summary.png)
 
 **Control 2, the AWS identity, allows too much.** I ran an EC2 dry run, which checks a permission without doing anything. I expected a refusal. AWS answered: "Request would have succeeded". The identity was allowed to stop the server.
 
