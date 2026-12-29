@@ -129,7 +129,7 @@ Because this page describes weak spots, I left out everything that leads to the 
 
 ---
 
-**Ashutosh Tewari** | [LinkedIn](https://www.linkedin.com/in/ashutosh-tewari)
+**Ashutosh Tewari** | [LinkedIn](https://www.linkedin.com/in/ashutosh-tewari) | [Read the story on Medium](https://medium.com/@ashutosh.tewari/do-not-lose-this-box-the-undocumented-server-that-paid-a-merchant-twice-ff06956c0c6b)
 
 **AWS services in this review:** CloudFormation, CloudFront, S3, API Gateway, Lambda, DynamoDB, EventBridge, EC2, IAM, CloudWatch, CloudTrail, Price List, Cost Explorer
 
