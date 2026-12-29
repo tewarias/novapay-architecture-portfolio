@@ -8,8 +8,6 @@ The [main page](../README.md) shows the results. This page shows how they came a
 
 **Whose words are these?** The main requests come from the bootcamp's instructions. The question about the disk is my own. The question about the arrow on the map and the longer check of the activity log were suggested by the AI assistant I studied with, and I approved them. The assistant also worded the test of the guard and the dry run. Running both in the real environment was my idea, and so was the proposal to separate the permissions.
 
-The assistant also suggested the ratings on the [risk page](RISKS.md). When I asked for a second look at them, it found the open payment list.
-
 ## How the work was organised
 
 I gave the task and approved the plan. The agents read from AWS through two controls, the guard and one shared AWS identity, and wrote the results. I reviewed them and asked for proof.
